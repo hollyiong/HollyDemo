@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============================================================
+       META / SEO — replace title, description and og:image
+       ============================================================ -->
+  <title>Holly Iong — Luxury Retail &amp; Brand Management Leader</title>
+  <meta name="description" content="Holly Iong — Luxury Retail & Brand Management Leader. High-net-worth clienteling, omnichannel CRM, boutique operations and brand storytelling across LVMH (DFS) and Louis Vuitton." />
+  <meta property="og:title" content="Holly Iong — Luxury Retail & Brand Management Leader" />
+  <meta property="og:description" content="Clienteling, brand storytelling and boutique operations for luxury retail." />
+  <meta property="og:type" content="website" />
+  <!-- REPLACE: your social share image (1200x630 recommended) -->
+  <meta property="og:image" content="assets/og-cover.jpg" />
+
+  <!-- ============================================================
+       FONTS — Cormorant Garamond (serif display) + Plus Jakarta Sans (body)
+       Google Fonts is standard for GitHub Pages. If your audience is
+       in a region where fonts.googleapis.com is blocked, swap the
+       stylesheet URL for a self-hosted mirror or download the fonts.
+       ============================================================ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F9F8F6'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' text-anchor='middle' fill='%23C5A880'%3EH%3C/text%3E%3C/svg%3E" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       The nav starts transparent over the hero and gains a frosted
+       solid background after scrolling (handled in script.js).
+       REPLACE: the name, anchor links and the CTA label.
+       ============================================================ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#top" aria-label="Holly Iong — home">
+        <!-- REPLACE: your monogram / wordmark -->
+        <span class="nav__monogram">HI</span>
+        <span class="nav__name">Holly Iong</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#work">Selected Work</a>
+        <a href="#reel">Campaign Reel</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#contact" class="nav__cta">Private Contact</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         1. FULL-SCREEN EDITORIAL HERO
+         REPLACE:
+         - The <video> src below with your own muted loop (.mp4).
+         - The poster image with a still frame (assets/hero-poster.jpg).
+         - Name, title and the small location line.
+         ============================================================ -->
+    <section class="hero" id="top">
+      <div class="hero__media" aria-hidden="true">
+        <!-- REPLACE: hero background video. Keep muted + loop + playsinline.
+             A clean placeholder demo clip is used until you add yours. -->
+        <video
+          class="hero__video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="assets/hero-poster.jpg">
+          <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
+          <!-- REPLACE: your own file, e.g. <source src="assets/hero.mp4" type="video/mp4" /> -->
+        </video>
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--light reveal">Luxury Retail · Brand Management · Clienteling</p>
+        <h1 class="hero__title reveal">
+          Holly Iong
+          <span class="hero__title-sub">Luxury Retail &amp; Brand Management Leader</span>
+        </h1>
+        <p class="hero__lede reveal">
+          Building considered client relationships, boutique operations and brand stories
+          across LVMH maisons in Macau — and beyond.
+        </p>
+        <div class="hero__meta reveal">
+          <span>Macau SAR</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>Open to relocation</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span>English · Cantonese · Mandarin</span>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#philosophy" aria-label="Scroll to philosophy">
+        <span class="scroll-cue__text">Scroll</span>
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         2. EXECUTIVE PHILOSOPHY & BIO
+         REPLACE:
+         - Portrait image: assets/portrait.jpg (high-contrast editorial).
+         - The brand statement and bio paragraphs.
+         - Timeline entries (dates, roles, results).
+         ============================================================ -->
+    <section class="section philosophy" id="philosophy">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">01 — Executive Philosophy</p>
+          <h2 class="section__title">The luxury of a<br />considered relationship</h2>
+        </div>
+
+        <div class="bio-grid">
+          <!-- REPLACE: editorial portrait. Drop assets/portrait.jpg next to index.html.
+               Until then an elegant labelled placeholder is shown. -->
+          <figure class="portrait reveal" data-placeholder="Portrait · assets/portrait.jpg">
+            <img src="assets/portrait.jpg" alt="Holly Iong — editorial portrait" loading="lazy"
+                 onerror="this.closest('.portrait').classList.add('is-empty')" />
+            <figcaption class="portrait__caption">Holly Iong · Macau</figcaption>
+          </figure>
+
+          <div class="bio-copy reveal">
+            <p class="bio__statement">
+              “Luxury is not a transaction. It is a sustained relationship —
+              and every client journey should feel considered, personal and quietly extraordinary.”
+            </p>
+            <p>
+              Since 2019 I have led retail teams across LVMH boutiques in Macau, pairing
+              brand storytelling with rigorous commercial discipline. My practice spans
+              high-net-worth clienteling, omnichannel CRM, boutique operations, visual
+              merchandising and the development of people — from floor coaching and
+              talent mapping to global service recognition.
+            </p>
+            <p>
+              At DFS Group (LVMH) I managed a portfolio of beauty and prestige sunglasses
+              brands and grew annual CRM-attributed revenue to US$1.9M, while at Louis
+              Vuitton I led the Women’s Accessories category through a full seasonal
+              launch calendar. I also work at the intersection of retail and AI-enabled
+              content — building multimodal workflows for internal operations and
+              client-facing storytelling.
+            </p>
+
+            <ul class="bio__facts">
+              <li><span class="bio__fact-label">Based</span><span>Macau SAR · relocation open</span></li>
+              <li><span class="bio__fact-label">Languages</span><span>English · Cantonese · Mandarin</span></li>
+              <li><span class="bio__fact-label">Education</span><span>B.A. Political Science, UCLA · UCL Exchange</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- CAREER TIMELINE (optional — edit dates, roles and bullets) -->
+        <div class="timeline reveal">
+          <h3 class="timeline__heading">Career at a glance</h3>
+          <ol class="timeline__list">
+            <li>
+              <span class="timeline__date">Jul–Oct 2026</span>
+              <div class="timeline__body">
+                <h4>Team Manager — Louis Vuitton, Macau</h4>
+                <p>Women’s Accessories category; US$812K appointment sales and appointment mix lifted from 9.4% to 12.8%.</p>
+              </div>
+            </li>
+            <li>
+              <span class="timeline__date">Mar 2024–May 2026</span>
+              <div class="timeline__body">
+                <h4>Sales Manager — DFS Group (LVMH), Macau</h4>
+                <p>30-person team across 33 beauty &amp; sunglasses brands; 2026 YTD budget exceeded by 38%; CRM revenue US$1.9M (+76% YoY).</p>
+              </div>
+            </li>
+            <li>
+              <span class="timeline__date">Sep 2019–Mar 2024</span>
+              <div class="timeline__body">
+                <h4>Management Trainee → Product Sales Manager — DFS Group</h4>
+                <p>Store-in-charge of Bottega Veneta, Chloé, Fendi and Saint Laurent; budget +26%, team productivity +114%.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. INTERACTIVE CAREER & BRAND IMPACT SHOWCASE
+         Filterable grid + modal lightbox.
+         HOW TO ADD A PROJECT:
+         1. Copy an existing <article class="card"> block.
+         2. Set data-category to one of: flagship | clienteling | visual.
+         3. Replace image, title, result line and the hidden .case-detail.
+         4. Add your photos to assets/ and list them as .slide images.
+         5. Optional video: add a .case-video block with data-video.
+         ============================================================ -->
+    <section class="section work" id="work">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">02 — Selected Work</p>
+          <h2 class="section__title">Career &amp; brand impact</h2>
+          <p class="section__intro">
+            A selection of flagship operations, clienteling programmes and merchandising
+            initiatives. Figures are self-reported in the candidate’s CV and should be
+            verified before publication.
+          </p>
+        </div>
+
+        <!-- FILTER BUTTONS -->
+        <div class="filters reveal" role="tablist" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter" data-filter="flagship" role="tab" aria-selected="false">Flagship Operations</button>
+          <button class="filter" data-filter="clienteling" role="tab" aria-selected="false">VIP Clienteling</button>
+          <button class="filter" data-filter="visual" role="tab" aria-selected="false">Visual Merchandising</button>
+        </div>
+
+        <div class="grid" id="projectGrid">
+
+          <!-- ============ PROJECT 1 ============ -->
+          <article class="card reveal" data-category="flagship" tabindex="0" role="button"
+                   aria-label="Open case study: Beauty and Sunglasses Portfolio Leadership">
+            <div class="card__media" data-placeholder="Project image · assets/project-1.jpg">
+              <img src="assets/project-1.jpg" alt="Beauty and sunglasses portfolio at DFS" loading="lazy"
+                   onerror="this.closest('.card__media').classList.add('is-empty')" />
+              <span class="card__tag">Flagship Operations</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Beauty &amp; Sunglasses Portfolio Leadership</h3>
+              <p class="card__result">+38% YTD budget · 30 associates · 33 brands</p>
+              <span class="card__open">View case study <span aria-hidden="true">→</span></span>
+            </div>
+
+            <!-- HIDDEN CASE DETAIL — rendered inside the modal -->
+            <div class="case-detail" hidden>
+              <p class="case__meta">Sales Manager · DFS Group (LVMH) · Macau · Mar 2024–May 2026</p>
+
+              <!-- Optional video showcase: replace data-video with your .mp4 -->
+              <div class="case-video" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+                   data-poster="assets/project-1-poster.jpg" role="button" tabindex="0"
+                   aria-label="Play project video">
+                <img src="assets/project-1-poster.jpg" alt="" loading="lazy"
+                     onerror="this.style.display='none'" />
+                <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                <span class="case-video__label">Video showcase · replace with your clip</span>
+              </div>
+
+              <!-- Photo carousel: add/remove <figure class="slide"> blocks -->
+              <div class="carousel" data-carousel>
+                <div class="carousel__track">
+                  <figure class="slide" data-placeholder="Photo 1 · assets/project-1-1.jpg">
+                    <img src="assets/project-1-1.jpg" alt="Beauty counter experience" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 2 · assets/project-1-2.jpg">
+                    <img src="assets/project-1-2.jpg" alt="Sunglasses merchandising" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 3 · assets/project-1-3.jpg">
+                    <img src="assets/project-1-3.jpg" alt="Team coaching session" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                </div>
+                <button class="car-btn car-btn--prev" aria-label="Previous photo">‹</button>
+                <button class="car-btn car-btn--next" aria-label="Next photo">›</button>
+                <div class="car-dots" role="tablist" aria-label="Carousel pagination"></div>
+              </div>
+
+              <div class="case__metrics">
+                <div class="metric"><span class="metric__value">+38%</span><span class="metric__label">2026 YTD budget exceeded (19 pts ahead of department)</span></div>
+                <div class="metric"><span class="metric__value">+31%</span><span class="metric__label">YoY brand performance</span></div>
+                <div class="metric"><span class="metric__value">+40%</span><span class="metric__label">Productivity gain vs LY</span></div>
+                <div class="metric"><span class="metric__value">33</span><span class="metric__label">Beauty &amp; sunglasses brands managed</span></div>
+              </div>
+
+              <div class="case__copy">
+                <p>
+                  Led a team of 30 across 33 luxury beauty and sunglasses brands — including
+                  La Mer, La Prairie, Helena Rubinstein and Gucci — delivering 95% of the 2025
+                  target, five points ahead of the total store trend. Weekly SKU-level sales
+                  analysis, real-time resource reallocation and 16 vendor-funded incentive
+                  programmes drove a 40% YoY productivity gain.
+                </p>
+                <p>
+                  The portfolio also achieved #1 sunglasses sales rank in Macau in 2025,
+                  contributing 33% of divisional sales, supported by assortment planning,
+                  sell-through analysis and daily product-specific targets.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============ PROJECT 2 ============ -->
+          <article class="card reveal" data-category="clienteling" tabindex="0" role="button"
+                   aria-label="Open case study: Omnichannel CRM and Social-First Clienteling">
+            <div class="card__media" data-placeholder="Project image · assets/project-2.jpg">
+              <img src="assets/project-2.jpg" alt="Omnichannel clienteling on WeChat and RedNote" loading="lazy"
+                   onerror="this.closest('.card__media').classList.add('is-empty')" />
+              <span class="card__tag">VIP Clienteling</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Omnichannel CRM &amp; Social-First Clienteling</h3>
+              <p class="card__result">US$1.9M CRM revenue · +76% YoY · 54% repeat purchase</p>
+              <span class="card__open">View case study <span aria-hidden="true">→</span></span>
+            </div>
+
+            <div class="case-detail" hidden>
+              <p class="case__meta">Digital Captain &amp; CRM Lead · DFS Group (LVMH) · Macau</p>
+
+              <div class="case-video" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+                   data-poster="assets/project-2-poster.jpg" role="button" tabindex="0"
+                   aria-label="Play project video">
+                <img src="assets/project-2-poster.jpg" alt="" loading="lazy"
+                     onerror="this.style.display='none'" />
+                <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                <span class="case-video__label">Video showcase · replace with your clip</span>
+              </div>
+
+              <div class="carousel" data-carousel>
+                <div class="carousel__track">
+                  <figure class="slide" data-placeholder="Photo 1 · assets/project-2-1.jpg">
+                    <img src="assets/project-2-1.jpg" alt="WeChat clienteling journey" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 2 · assets/project-2-2.jpg">
+                    <img src="assets/project-2-2.jpg" alt="RedNote content calendar" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 3 · assets/project-2-3.jpg">
+                    <img src="assets/project-2-3.jpg" alt="KOS coaching workshop" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                </div>
+                <button class="car-btn car-btn--prev" aria-label="Previous photo">‹</button>
+                <button class="car-btn car-btn--next" aria-label="Next photo">›</button>
+                <div class="car-dots" role="tablist" aria-label="Carousel pagination"></div>
+              </div>
+
+              <div class="case__metrics">
+                <div class="metric"><span class="metric__value">$1.9M</span><span class="metric__label">Annual CRM-attributed revenue</span></div>
+                <div class="metric"><span class="metric__value">+76%</span><span class="metric__label">YoY CRM revenue growth</span></div>
+                <div class="metric"><span class="metric__value">54%</span><span class="metric__label">Repeat purchase rate</span></div>
+                <div class="metric"><span class="metric__value">$265K</span><span class="metric__label">RedNote-attributed sales (52% O2O conversion)</span></div>
+              </div>
+
+              <div class="case__copy">
+                <p>
+                  Pioneered a synchronized “Public-to-Private” sales funnel across RedNote
+                  and WeChat/WeCom, coaching 63 client-experience experts and 25 Key Opinion
+                  Sales associates. A structured digital marketing calendar and 1:1
+                  engagement playbooks lifted annual CRM revenue to US$1.9M and repeat
+                  purchase rate to 54%.
+                </p>
+                <p>
+                  In ten months, 25 KOS accounts produced 1,715 posts, 51K interactions and
+                  over one million views; 1,107 viewers were converted into the private
+                  database, with 571 O2O conversions (52%) and US$265K in attributed sales.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============ PROJECT 3 ============ -->
+          <article class="card reveal" data-category="clienteling" tabindex="0" role="button"
+                   aria-label="Open case study: VIC Events and Experiential Retail">
+            <div class="card__media" data-placeholder="Project image · assets/project-3.jpg">
+              <img src="assets/project-3.jpg" alt="Private VIC event and trunk show" loading="lazy"
+                   onerror="this.closest('.card__media').classList.add('is-empty')" />
+              <span class="card__tag">VIP Clienteling</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">VIC Events &amp; Experiential Retail</h3>
+              <p class="card__result">$152K from 162 guests · 34% conversion</p>
+              <span class="card__open">View case study <span aria-hidden="true">→</span></span>
+            </div>
+
+            <div class="case-detail" hidden>
+              <p class="case__meta">Clienteling &amp; Experiential Campaigns · DFS Group (LVMH)</p>
+
+              <div class="case-video" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+                   data-poster="assets/project-3-poster.jpg" role="button" tabindex="0"
+                   aria-label="Play project video">
+                <img src="assets/project-3-poster.jpg" alt="" loading="lazy"
+                     onerror="this.style.display='none'" />
+                <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                <span class="case-video__label">Video showcase · replace with your clip</span>
+              </div>
+
+              <div class="carousel" data-carousel>
+                <div class="carousel__track">
+                  <figure class="slide" data-placeholder="Photo 1 · assets/project-3-1.jpg">
+                    <img src="assets/project-3-1.jpg" alt="Private client event" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 2 · assets/project-3-2.jpg">
+                    <img src="assets/project-3-2.jpg" alt="Product storytelling moment" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 3 · assets/project-3-3.jpg">
+                    <img src="assets/project-3-3.jpg" alt="Personalized gifting" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                </div>
+                <button class="car-btn car-btn--prev" aria-label="Previous photo">‹</button>
+                <button class="car-btn car-btn--next" aria-label="Next photo">›</button>
+                <div class="car-dots" role="tablist" aria-label="Carousel pagination"></div>
+              </div>
+
+              <div class="case__metrics">
+                <div class="metric"><span class="metric__value">$152K</span><span class="metric__label">Revenue from five exclusive events</span></div>
+                <div class="metric"><span class="metric__value">162</span><span class="metric__label">High-value guests</span></div>
+                <div class="metric"><span class="metric__value">34%</span><span class="metric__label">Conversion rate</span></div>
+                <div class="metric"><span class="metric__value">$128K</span><span class="metric__label">Lunar New Year incremental sales</span></div>
+              </div>
+
+              <div class="case__copy">
+                <p>
+                  Using Salesforce purchase history and engagement signals, VICs were
+                  identified and invited to five curated events that generated US$152K from
+                  162 guests at a 34% conversion rate. A La Mer new-product launch paired
+                  1,000 personalized 1:1 messages with in-store services, securing 37
+                  appointments (26% attendance) and US$21K in CRM sales.
+                </p>
+                <p>
+                  The 2026 Lunar New Year season combined early-bird appointments and
+                  flash offers through WeCom and RedNote, delivering +30% YoY CRM revenue
+                  and US$128K in incremental associated sales.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============ PROJECT 4 ============ -->
+          <article class="card reveal" data-category="flagship" tabindex="0" role="button"
+                   aria-label="Open case study: Boutique Operations and Pop-up Storytelling">
+            <div class="card__media" data-placeholder="Project image · assets/project-4.jpg">
+              <img src="assets/project-4.jpg" alt="Luxury fashion boutique floor" loading="lazy"
+                   onerror="this.closest('.card__media').classList.add('is-empty')" />
+              <span class="card__tag">Flagship Operations</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Boutique Operations &amp; Pop-up Storytelling</h3>
+              <p class="card__result">+26% budget · +114% productivity · $218K incremental</p>
+              <span class="card__open">View case study <span aria-hidden="true">→</span></span>
+            </div>
+
+            <div class="case-detail" hidden>
+              <p class="case__meta">Store-in-charge · Bottega Veneta, Chloé, Fendi, Saint Laurent · DFS Group · Sep 2019–Mar 2024</p>
+
+              <div class="case-video" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+                   data-poster="assets/project-4-poster.jpg" role="button" tabindex="0"
+                   aria-label="Play project video">
+                <img src="assets/project-4-poster.jpg" alt="" loading="lazy"
+                     onerror="this.style.display='none'" />
+                <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                <span class="case-video__label">Video showcase · replace with your clip</span>
+              </div>
+
+              <div class="carousel" data-carousel>
+                <div class="carousel__track">
+                  <figure class="slide" data-placeholder="Photo 1 · assets/project-4-1.jpg">
+                    <img src="assets/project-4-1.jpg" alt="Boutique interior" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 2 · assets/project-4-2.jpg">
+                    <img src="assets/project-4-2.jpg" alt="Bottega Veneta pop-up" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 3 · assets/project-4-3.jpg">
+                    <img src="assets/project-4-3.jpg" alt="Private appointment setting" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                </div>
+                <button class="car-btn car-btn--prev" aria-label="Previous photo">‹</button>
+                <button class="car-btn car-btn--next" aria-label="Next photo">›</button>
+                <div class="car-dots" role="tablist" aria-label="Carousel pagination"></div>
+              </div>
+
+              <div class="case__metrics">
+                <div class="metric"><span class="metric__value">+26%</span><span class="metric__label">Budget exceeded (29 pts ahead of department)</span></div>
+                <div class="metric"><span class="metric__value">+114%</span><span class="metric__label">Team productivity gain</span></div>
+                <div class="metric"><span class="metric__value">$218K</span><span class="metric__label">Incremental revenue · 311 new prestige clients</span></div>
+                <div class="metric"><span class="metric__value">+24%</span><span class="metric__label">Customer experience score (CXE) YoY</span></div>
+              </div>
+
+              <div class="case__copy">
+                <p>
+                  As store-in-charge of four luxury fashion boutiques, led a team of 25 and
+                  exceeded budget by 26%. Bi-weekly reviews, 9-box talent assessments and
+                  real-time floor coaching lifted productivity by 114%, while data-driven
+                  promotions and a six-month outreach campaign converted 311 new prestige
+                  clients for US$218K in incremental revenue.
+                </p>
+                <p>
+                  A Bottega Veneta pop-up served as a traffic stopper and generated US$31K in
+                  two months; curated Lunar New Year appointments with personalized
+                  lookbooks and exclusive GWP produced US$35K in associated sales.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============ PROJECT 5 ============ -->
+          <article class="card reveal" data-category="visual" tabindex="0" role="button"
+                   aria-label="Open case study: Assortment, Zoning and Sell-Through">
+            <div class="card__media" data-placeholder="Project image · assets/project-5.jpg">
+              <img src="assets/project-5.jpg" alt="Visual merchandising and assortment" loading="lazy"
+                   onerror="this.closest('.card__media').classList.add('is-empty')" />
+              <span class="card__tag">Visual Merchandising</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Assortment, Zoning &amp; Sell-Through</h3>
+              <p class="card__result">#1 Macau sunglasses · 33% divisional mix · +13% cold zones</p>
+              <span class="card__open">View case study <span aria-hidden="true">→</span></span>
+            </div>
+
+            <div class="case-detail" hidden>
+              <p class="case__meta">Merchandising Partnership · DFS Group (LVMH)</p>
+
+              <div class="case-video" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+                   data-poster="assets/project-5-poster.jpg" role="button" tabindex="0"
+                   aria-label="Play project video">
+                <img src="assets/project-5-poster.jpg" alt="" loading="lazy"
+                     onerror="this.style.display='none'" />
+                <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                <span class="case-video__label">Video showcase · replace with your clip</span>
+              </div>
+
+              <div class="carousel" data-carousel>
+                <div class="carousel__track">
+                  <figure class="slide" data-placeholder="Photo 1 · assets/project-5-1.jpg">
+                    <img src="assets/project-5-1.jpg" alt="Sunglasses wall display" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 2 · assets/project-5-2.jpg">
+                    <img src="assets/project-5-2.jpg" alt="Product zoning plan" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 3 · assets/project-5-3.jpg">
+                    <img src="assets/project-5-3.jpg" alt="Seasonal visual concept" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                </div>
+                <button class="car-btn car-btn--prev" aria-label="Previous photo">‹</button>
+                <button class="car-btn car-btn--next" aria-label="Next photo">›</button>
+                <div class="car-dots" role="tablist" aria-label="Carousel pagination"></div>
+              </div>
+
+              <div class="case__metrics">
+                <div class="metric"><span class="metric__value">#1</span><span class="metric__label">Sunglasses sales rank in Macau, 2025</span></div>
+                <div class="metric"><span class="metric__value">33%</span><span class="metric__label">Share of divisional sunglasses sales</span></div>
+                <div class="metric"><span class="metric__value">+13%</span><span class="metric__label">Sales in reorganized “cold zones”</span></div>
+                <div class="metric"><span class="metric__value">+43%</span><span class="metric__label">Key-SKU stock units secured pre-peak</span></div>
+              </div>
+
+              <div class="case__copy">
+                <p>
+                  Partnered with merchandising and planning on assortment, SKU sell-through
+                  and inventory aging. Reorganizing product zoning and back-of-house stock
+                  flow lifted underperforming cold zones by 13%, while pre-peak analysis
+                  secured a 43% uplift in stock units on key high-margin SKUs.
+                </p>
+                <p>
+                  The sunglasses category reached #1 in Macau in 2025, contributing 33% of
+                  divisional sales, with +86% transactions, +22% ticket spend and +60% UPT
+                  versus the prior year.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============ PROJECT 6 ============ -->
+          <article class="card reveal" data-category="visual" tabindex="0" role="button"
+                   aria-label="Open case study: Louis Vuitton Women's Accessories Launch Calendar">
+            <div class="card__media" data-placeholder="Project image · assets/project-6.jpg">
+              <img src="assets/project-6.jpg" alt="Louis Vuitton women's accessories launch" loading="lazy"
+                   onerror="this.closest('.card__media').classList.add('is-empty')" />
+              <span class="card__tag">Visual Merchandising</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Louis Vuitton Women’s Accessories &amp; Launch Calendar</h3>
+              <p class="card__result">$812K appointment sales · mix 9.4% → 12.8%</p>
+              <span class="card__open">View case study <span aria-hidden="true">→</span></span>
+            </div>
+
+            <div class="case-detail" hidden>
+              <p class="case__meta">Team Manager · Louis Vuitton, Macau · Jul–Oct 2026</p>
+
+              <div class="case-video" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+                   data-poster="assets/project-6-poster.jpg" role="button" tabindex="0"
+                   aria-label="Play project video">
+                <img src="assets/project-6-poster.jpg" alt="" loading="lazy"
+                     onerror="this.style.display='none'" />
+                <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+                <span class="case-video__label">Video showcase · replace with your clip</span>
+              </div>
+
+              <div class="carousel" data-carousel>
+                <div class="carousel__track">
+                  <figure class="slide" data-placeholder="Photo 1 · assets/project-6-1.jpg">
+                    <img src="assets/project-6-1.jpg" alt="Women's accessories display" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 2 · assets/project-6-2.jpg">
+                    <img src="assets/project-6-2.jpg" alt="Trunk collection launch" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                  <figure class="slide" data-placeholder="Photo 3 · assets/project-6-3.jpg">
+                    <img src="assets/project-6-3.jpg" alt="Private appointment" loading="lazy"
+                         onerror="this.closest('.slide').classList.add('is-empty')" />
+                  </figure>
+                </div>
+                <button class="car-btn car-btn--prev" aria-label="Previous photo">‹</button>
+                <button class="car-btn car-btn--next" aria-label="Next photo">›</button>
+                <div class="car-dots" role="tablist" aria-label="Carousel pagination"></div>
+              </div>
+
+              <div class="case__metrics">
+                <div class="metric"><span class="metric__value">$812K</span><span class="metric__label">Appointment sales, Jul–Oct 2026</span></div>
+                <div class="metric"><span class="metric__value">+3.4pts</span><span class="metric__label">Appointment mix 9.4% → 12.8%</span></div>
+                <div class="metric"><span class="metric__value">+19pts</span><span class="metric__label">Women’s Accessories ahead of store</span></div>
+                <div class="metric"><span class="metric__value">+33%</span><span class="metric__label">Sales lift for coached advisors vs LY</span></div>
+              </div>
+
+              <div class="case__copy">
+                <p>
+                  Led seven Client Advisors and the Women’s Accessories category, breaking
+                  monthly targets into weekly, daily and category-level plans. Appointment
+                  sales reached US$811,965.77, with appointment mix improving from 9.4% to
+                  12.8% and US$68K in associate appointment sales — including a US$33K Les
+                  Extraordinaires Croco Capucine redemption.
+                </p>
+                <p>
+                  Coordinated FW26, Men’s SS26, the October Drop + Trunk Collection, SKI and
+                  other launches to brand visual standards, and introduced RFID maintenance
+                  and replenishment SOPs. Tailored coaching lifted two underperforming
+                  advisors by 33% YoY, while the team delivered US$131K in associated sales.
+                </p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="grid__empty" id="gridEmpty" hidden>No projects in this category yet.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. MEDIA & CAMPAIGN REEL
+         Horizontal scroll lookbook. Each .reel-item opens a clean
+         video lightbox. REPLACE: data-video (.mp4), poster images,
+         titles and captions. Add/remove items freely.
+         ============================================================ -->
+    <section class="section reel" id="reel">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">03 — Media &amp; Campaign Reel</p>
+          <h2 class="section__title">Store openings, trunk shows &amp; concepts</h2>
+          <p class="section__intro">
+            A moving lookbook of in-store experiences and campaign work. Select a frame to
+            play the reel.
+          </p>
+        </div>
+
+        <div class="reel__controls reveal">
+          <button class="reel-arrow" id="reelPrev" aria-label="Scroll left">‹</button>
+          <button class="reel-arrow" id="reelNext" aria-label="Scroll right">›</button>
+        </div>
+
+        <div class="reel__track" id="reelTrack" tabindex="0" aria-label="Campaign reel">
+
+          <!-- REPLACE each item: data-video = your .mp4; poster = your .jpg -->
+          <article class="reel-item reveal">
+            <button class="reel-card" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+                    data-poster="assets/reel-1.jpg" aria-label="Play: Flagship store opening">
+              <span class="reel-card__media" data-placeholder="Reel still · assets/reel-1.jpg">
+                <img src="assets/reel-1.jpg" alt="Flagship store opening" loading="lazy"
+                     onerror="this.closest('.reel-card__media').classList.add('is-empty')" />
+                <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              </span>
+              <span class="reel-card__caption">
+                <span class="reel-card__kicker">Store Opening</span>
+                <span class="reel-card__title">Beauty &amp; Sunglasses Flagship</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="reel-item reveal">
+            <button class="reel-card" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+                    data-poster="assets/reel-2.jpg" aria-label="Play: Private trunk show">
+              <span class="reel-card__media" data-placeholder="Reel still · assets/reel-2.jpg">
+                <img src="assets/reel-2.jpg" alt="Private trunk show" loading="lazy"
+                     onerror="this.closest('.reel-card__media').classList.add('is-empty')" />
+                <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              </span>
+              <span class="reel-card__caption">
+                <span class="reel-card__kicker">Trunk Show</span>
+                <span class="reel-card__title">Private VIC Presentation</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="reel-item reveal">
+            <button class="reel-card" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+                    data-poster="assets/reel-3.jpg" aria-label="Play: Visual merchandising concept">
+              <span class="reel-card__media" data-placeholder="Reel still · assets/reel-3.jpg">
+                <img src="assets/reel-3.jpg" alt="Visual merchandising concept" loading="lazy"
+                     onerror="this.closest('.reel-card__media').classList.add('is-empty')" />
+                <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              </span>
+              <span class="reel-card__caption">
+                <span class="reel-card__kicker">Merchandising</span>
+                <span class="reel-card__title">Seasonal Visual Concept</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="reel-item reveal">
+            <button class="reel-card" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+                    data-poster="assets/reel-4.jpg" aria-label="Play: Lunar New Year campaign">
+              <span class="reel-card__media" data-placeholder="Reel still · assets/reel-4.jpg">
+                <img src="assets/reel-4.jpg" alt="Lunar New Year clienteling campaign" loading="lazy"
+                     onerror="this.closest('.reel-card__media').classList.add('is-empty')" />
+                <span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              </span>
+              <span class="reel-card__caption">
+                <span class="reel-card__kicker">Campaign</span>
+                <span class="reel-card__title">Lunar New Year Clienteling</span>
+              </span>
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. CORE COMPETENCIES & METRICS
+         REPLACE: metric values and competency copy as needed.
+         ============================================================ -->
+    <section class="section expertise" id="expertise">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">04 — Expertise &amp; Metrics</p>
+          <h2 class="section__title">A measured practice</h2>
+        </div>
+
+        <!-- HEADLINE METRICS (self-reported in CV) -->
+        <div class="metrics-band reveal">
+          <div class="metric metric--lg">
+            <span class="metric__value">$1.9M</span>
+            <span class="metric__label">Annual CRM-attributed revenue, +76% YoY</span>
+          </div>
+          <div class="metric metric--lg">
+            <span class="metric__value">54%</span>
+            <span class="metric__label">Repeat purchase rate</span>
+          </div>
+          <div class="metric metric--lg">
+            <span class="metric__value">+38%</span>
+            <span class="metric__label">2026 YTD budget exceeded, 19 pts ahead of department</span>
+          </div>
+          <div class="metric metric--lg">
+            <span class="metric__value">188</span>
+            <span class="metric__label">Associates trained across two clienteling curricula</span>
+          </div>
+        </div>
+        <p class="metrics-note reveal">
+          Figures are self-reported from the candidate’s CV and should be verified against
+          performance records before publication.
+        </p>
+
+        <!-- COMPETENCY PILLARS -->
+        <div class="pillars">
+          <article class="pillar reveal">
+            <span class="pillar__index">01</span>
+            <h3>Omnichannel Luxury Strategy</h3>
+            <p>WeChat/WeCom, RedNote, CRM and O2O journeys — from content calendars and KOS
+            programmes to BOPIS and click-and-collect. 1,715 RedNote posts, 1M+ views and
+            US$265K attributed sales.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar__index">02</span>
+            <h3>High-Net-Worth Clienteling</h3>
+            <p>VIC identification through Salesforce, appointment-based experiences, private
+            events and 1:1 re-engagement. US$152K from 162 guests at 34% conversion.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar__index">03</span>
+            <h3>P&amp;L &amp; Boutique Operations</h3>
+            <p>OTB management (US$3.6M), sell-through and inventory aging, staffing and
+            incentive design, BOH and RFID SOPs, and after-sales service recovery.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar__index">04</span>
+            <h3>Team Couture Training</h3>
+            <p>Talent mapping, 9-box reviews, tailored coaching and recognition systems —
+            producing two global Brand Best Beauty Advisors and 17% of 2025 Global Service
+            Stars from the team.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar__index">05</span>
+            <h3>Brand Storytelling &amp; Experiential Retail</h3>
+            <p>Trunk shows, pop-ups, personalized lookbooks and GWP programmes that translate
+            maison heritage into memorable client moments.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar__index">06</span>
+            <h3>Data, CRM &amp; AI-Enabled Content</h3>
+            <p>MicroStrategy, Power Automate, Power BI and Salesforce; multimodal workflows
+            with LVMH MaIA, DeepSeek, Doubao and Canva for SOPs, outreach and creative.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. PRIVATE CONTACT & CONCIERGE FOOTER
+         REPLACE: email, LinkedIn, GitHub, phone and CV file name.
+         ============================================================ -->
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__invite reveal">
+            <p class="eyebrow eyebrow--light">05 — Private Concierge</p>
+            <h2 class="footer__title">Let’s begin a<br />considered conversation.</h2>
+            <p class="footer__text">
+              For luxury retail leadership, clienteling partnerships or boutique operations
+              roles — and for confidential introductions.
+            </p>
+          </div>
+
+          <div class="footer__contact reveal">
+            <!-- REPLACE: your email address -->
+            <button class="contact-row" id="copyEmail" data-email="iongkain@ymail.com"
+                    aria-label="Copy email address">
+              <span class="contact-row__label">Email</span>
+              <span class="contact-row__value">iongkain@ymail.com</span>
+              <span class="contact-row__action">Copy</span>
+            </button>
+
+            <!-- REPLACE: your LinkedIn URL -->
+            <a class="contact-row" href="https://www.linkedin.com/in/hollyiong" target="_blank" rel="noopener noreferrer">
+              <span class="contact-row__label">LinkedIn</span>
+              <span class="contact-row__value">linkedin.com/in/hollyiong</span>
+              <span class="contact-row__action">Open ↗</span>
+            </a>
+
+            <!-- REPLACE: your GitHub URL (optional — delete this row if unused) -->
+            <a class="contact-row" href="https://github.com/hollyiong" target="_blank" rel="noopener noreferrer">
+              <span class="contact-row__label">GitHub</span>
+              <span class="contact-row__value">github.com/hollyiong</span>
+              <span class="contact-row__action">Open ↗</span>
+            </a>
+
+            <!-- REPLACE: your phone number (optional — delete this row if unused) -->
+            <a class="contact-row" href="tel:+85368182957">
+              <span class="contact-row__label">Phone</span>
+              <span class="contact-row__value">+853 6818 2957</span>
+              <span class="contact-row__action">Call ↗</span>
+            </a>
+
+            <!-- REPLACE: CV file. Put your PDF in assets/ and match the filename. -->
+            <a class="btn btn--gold footer__cv" href="assets/Holly-Iong-CV.pdf" download="Holly-Iong-CV.pdf">
+              Download CV <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span>© <span id="year"></span> Holly Iong. All rights reserved.</span>
+          <span class="footer__loc">Macau SAR · Open to relocation · English / Cantonese / Mandarin</span>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ============================================================
+       PROJECT MODAL (lightbox) — populated by script.js
+       ============================================================ -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="document">
+      <button class="modal__close" data-close aria-label="Close case study">×</button>
+      <div class="modal__content" id="modalContent"><!-- injected by JS --></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       VIDEO LIGHTBOX — used by reel and case-study videos
+       ============================================================ -->
+  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+    <div class="video-modal__backdrop" data-video-close></div>
+    <div class="video-modal__panel">
+      <button class="modal__close" data-video-close aria-label="Close video">×</button>
+      <video id="videoPlayer" controls playsinline preload="metadata"></video>
+    </div>
+  </div>
+
+  <!-- Toast for email copy -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
